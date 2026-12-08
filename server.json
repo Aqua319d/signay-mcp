@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.signay/mcp",
+  "title": "Signay U.S. Company Formation",
+  "description": "U.S. LLC and C-Corp cost estimates, founder guides, and setup links for non-U.S. founders.",
+  "version": "1.0.0",
+  "websiteUrl": "https://signay.com/",
+  "repository": {
+    "url": "https://github.com/Aqua319d/signay-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://signay.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.signay.com/api/public/mcp"
+    }
+  ]
+}
